@@ -1,6 +1,6 @@
 # Weekly Maintenance Report
 
-> Generated: 2026-11-30T21:51:28.995Z
+> Generated: 2026-11-30T21:58:54.653Z
 > Mode: apply
 
 ## Summary
@@ -8,7 +8,7 @@
 | Metric | Count |
 |--------|-------|
 | Directories scanned | 103 |
-| Files scanned | 499 |
+| Files scanned | 501 |
 | READMEs created | 0 |
 | Directories missing README (dry-run) | 0 |
 | Empty files found | 0 |
