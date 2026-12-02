@@ -1,6 +1,6 @@
 # Weekly Tasks
 
-> Generated: 2026-11-01T15:37:25.015Z
+> Generated: 2026-12-02T06:24:01.340Z
 > Files with weekly tasks are listed below with their todos, actions, and commands.
 
 ## Executable commands
@@ -1841,6 +1841,306 @@
 **Commands:**
 - `npm run format:check`
 
+### `logs/maintenance-2026-11-01.json`
+
+**Todos:**
+- [ ] Check formatting of `logs/maintenance-2026-11-01.json`
+
+**Actions:** `format-check`
+
+**Commands:**
+- `npm run format:check`
+
+### `logs/maintenance-2026-11-02.json`
+
+**Todos:**
+- [ ] Check formatting of `logs/maintenance-2026-11-02.json`
+
+**Actions:** `format-check`
+
+**Commands:**
+- `npm run format:check`
+
+### `logs/maintenance-2026-11-03.json`
+
+**Todos:**
+- [ ] Check formatting of `logs/maintenance-2026-11-03.json`
+
+**Actions:** `format-check`
+
+**Commands:**
+- `npm run format:check`
+
+### `logs/maintenance-2026-11-04.json`
+
+**Todos:**
+- [ ] Check formatting of `logs/maintenance-2026-11-04.json`
+
+**Actions:** `format-check`
+
+**Commands:**
+- `npm run format:check`
+
+### `logs/maintenance-2026-11-05.json`
+
+**Todos:**
+- [ ] Check formatting of `logs/maintenance-2026-11-05.json`
+
+**Actions:** `format-check`
+
+**Commands:**
+- `npm run format:check`
+
+### `logs/maintenance-2026-11-06.json`
+
+**Todos:**
+- [ ] Check formatting of `logs/maintenance-2026-11-06.json`
+
+**Actions:** `format-check`
+
+**Commands:**
+- `npm run format:check`
+
+### `logs/maintenance-2026-11-07.json`
+
+**Todos:**
+- [ ] Check formatting of `logs/maintenance-2026-11-07.json`
+
+**Actions:** `format-check`
+
+**Commands:**
+- `npm run format:check`
+
+### `logs/maintenance-2026-11-08.json`
+
+**Todos:**
+- [ ] Check formatting of `logs/maintenance-2026-11-08.json`
+
+**Actions:** `format-check`
+
+**Commands:**
+- `npm run format:check`
+
+### `logs/maintenance-2026-11-09.json`
+
+**Todos:**
+- [ ] Check formatting of `logs/maintenance-2026-11-09.json`
+
+**Actions:** `format-check`
+
+**Commands:**
+- `npm run format:check`
+
+### `logs/maintenance-2026-11-10.json`
+
+**Todos:**
+- [ ] Check formatting of `logs/maintenance-2026-11-10.json`
+
+**Actions:** `format-check`
+
+**Commands:**
+- `npm run format:check`
+
+### `logs/maintenance-2026-11-11.json`
+
+**Todos:**
+- [ ] Check formatting of `logs/maintenance-2026-11-11.json`
+
+**Actions:** `format-check`
+
+**Commands:**
+- `npm run format:check`
+
+### `logs/maintenance-2026-11-12.json`
+
+**Todos:**
+- [ ] Check formatting of `logs/maintenance-2026-11-12.json`
+
+**Actions:** `format-check`
+
+**Commands:**
+- `npm run format:check`
+
+### `logs/maintenance-2026-11-13.json`
+
+**Todos:**
+- [ ] Check formatting of `logs/maintenance-2026-11-13.json`
+
+**Actions:** `format-check`
+
+**Commands:**
+- `npm run format:check`
+
+### `logs/maintenance-2026-11-14.json`
+
+**Todos:**
+- [ ] Check formatting of `logs/maintenance-2026-11-14.json`
+
+**Actions:** `format-check`
+
+**Commands:**
+- `npm run format:check`
+
+### `logs/maintenance-2026-11-15.json`
+
+**Todos:**
+- [ ] Check formatting of `logs/maintenance-2026-11-15.json`
+
+**Actions:** `format-check`
+
+**Commands:**
+- `npm run format:check`
+
+### `logs/maintenance-2026-11-16.json`
+
+**Todos:**
+- [ ] Check formatting of `logs/maintenance-2026-11-16.json`
+
+**Actions:** `format-check`
+
+**Commands:**
+- `npm run format:check`
+
+### `logs/maintenance-2026-11-17.json`
+
+**Todos:**
+- [ ] Check formatting of `logs/maintenance-2026-11-17.json`
+
+**Actions:** `format-check`
+
+**Commands:**
+- `npm run format:check`
+
+### `logs/maintenance-2026-11-18.json`
+
+**Todos:**
+- [ ] Check formatting of `logs/maintenance-2026-11-18.json`
+
+**Actions:** `format-check`
+
+**Commands:**
+- `npm run format:check`
+
+### `logs/maintenance-2026-11-19.json`
+
+**Todos:**
+- [ ] Check formatting of `logs/maintenance-2026-11-19.json`
+
+**Actions:** `format-check`
+
+**Commands:**
+- `npm run format:check`
+
+### `logs/maintenance-2026-11-20.json`
+
+**Todos:**
+- [ ] Check formatting of `logs/maintenance-2026-11-20.json`
+
+**Actions:** `format-check`
+
+**Commands:**
+- `npm run format:check`
+
+### `logs/maintenance-2026-11-21.json`
+
+**Todos:**
+- [ ] Check formatting of `logs/maintenance-2026-11-21.json`
+
+**Actions:** `format-check`
+
+**Commands:**
+- `npm run format:check`
+
+### `logs/maintenance-2026-11-22.json`
+
+**Todos:**
+- [ ] Check formatting of `logs/maintenance-2026-11-22.json`
+
+**Actions:** `format-check`
+
+**Commands:**
+- `npm run format:check`
+
+### `logs/maintenance-2026-11-23.json`
+
+**Todos:**
+- [ ] Check formatting of `logs/maintenance-2026-11-23.json`
+
+**Actions:** `format-check`
+
+**Commands:**
+- `npm run format:check`
+
+### `logs/maintenance-2026-11-24.json`
+
+**Todos:**
+- [ ] Check formatting of `logs/maintenance-2026-11-24.json`
+
+**Actions:** `format-check`
+
+**Commands:**
+- `npm run format:check`
+
+### `logs/maintenance-2026-11-25.json`
+
+**Todos:**
+- [ ] Check formatting of `logs/maintenance-2026-11-25.json`
+
+**Actions:** `format-check`
+
+**Commands:**
+- `npm run format:check`
+
+### `logs/maintenance-2026-11-26.json`
+
+**Todos:**
+- [ ] Check formatting of `logs/maintenance-2026-11-26.json`
+
+**Actions:** `format-check`
+
+**Commands:**
+- `npm run format:check`
+
+### `logs/maintenance-2026-11-27.json`
+
+**Todos:**
+- [ ] Check formatting of `logs/maintenance-2026-11-27.json`
+
+**Actions:** `format-check`
+
+**Commands:**
+- `npm run format:check`
+
+### `logs/maintenance-2026-11-28.json`
+
+**Todos:**
+- [ ] Check formatting of `logs/maintenance-2026-11-28.json`
+
+**Actions:** `format-check`
+
+**Commands:**
+- `npm run format:check`
+
+### `logs/maintenance-2026-11-29.json`
+
+**Todos:**
+- [ ] Check formatting of `logs/maintenance-2026-11-29.json`
+
+**Actions:** `format-check`
+
+**Commands:**
+- `npm run format:check`
+
+### `logs/maintenance-2026-11-30.json`
+
+**Todos:**
+- [ ] Check formatting of `logs/maintenance-2026-11-30.json`
+
+**Actions:** `format-check`
+
+**Commands:**
+- `npm run format:check`
+
 ### `logs/README.md`
 
 **Todos:**
@@ -3345,6 +3645,306 @@
 
 **Todos:**
 - [ ] Regenerate the table of contents affecting `reports/maintenance-2026-10-31.md`
+
+**Actions:** `build-toc`
+
+**Commands:**
+- `npm run build:toc`
+
+### `reports/maintenance-2026-11-01.md`
+
+**Todos:**
+- [ ] Regenerate the table of contents affecting `reports/maintenance-2026-11-01.md`
+
+**Actions:** `build-toc`
+
+**Commands:**
+- `npm run build:toc`
+
+### `reports/maintenance-2026-11-02.md`
+
+**Todos:**
+- [ ] Regenerate the table of contents affecting `reports/maintenance-2026-11-02.md`
+
+**Actions:** `build-toc`
+
+**Commands:**
+- `npm run build:toc`
+
+### `reports/maintenance-2026-11-03.md`
+
+**Todos:**
+- [ ] Regenerate the table of contents affecting `reports/maintenance-2026-11-03.md`
+
+**Actions:** `build-toc`
+
+**Commands:**
+- `npm run build:toc`
+
+### `reports/maintenance-2026-11-04.md`
+
+**Todos:**
+- [ ] Regenerate the table of contents affecting `reports/maintenance-2026-11-04.md`
+
+**Actions:** `build-toc`
+
+**Commands:**
+- `npm run build:toc`
+
+### `reports/maintenance-2026-11-05.md`
+
+**Todos:**
+- [ ] Regenerate the table of contents affecting `reports/maintenance-2026-11-05.md`
+
+**Actions:** `build-toc`
+
+**Commands:**
+- `npm run build:toc`
+
+### `reports/maintenance-2026-11-06.md`
+
+**Todos:**
+- [ ] Regenerate the table of contents affecting `reports/maintenance-2026-11-06.md`
+
+**Actions:** `build-toc`
+
+**Commands:**
+- `npm run build:toc`
+
+### `reports/maintenance-2026-11-07.md`
+
+**Todos:**
+- [ ] Regenerate the table of contents affecting `reports/maintenance-2026-11-07.md`
+
+**Actions:** `build-toc`
+
+**Commands:**
+- `npm run build:toc`
+
+### `reports/maintenance-2026-11-08.md`
+
+**Todos:**
+- [ ] Regenerate the table of contents affecting `reports/maintenance-2026-11-08.md`
+
+**Actions:** `build-toc`
+
+**Commands:**
+- `npm run build:toc`
+
+### `reports/maintenance-2026-11-09.md`
+
+**Todos:**
+- [ ] Regenerate the table of contents affecting `reports/maintenance-2026-11-09.md`
+
+**Actions:** `build-toc`
+
+**Commands:**
+- `npm run build:toc`
+
+### `reports/maintenance-2026-11-10.md`
+
+**Todos:**
+- [ ] Regenerate the table of contents affecting `reports/maintenance-2026-11-10.md`
+
+**Actions:** `build-toc`
+
+**Commands:**
+- `npm run build:toc`
+
+### `reports/maintenance-2026-11-11.md`
+
+**Todos:**
+- [ ] Regenerate the table of contents affecting `reports/maintenance-2026-11-11.md`
+
+**Actions:** `build-toc`
+
+**Commands:**
+- `npm run build:toc`
+
+### `reports/maintenance-2026-11-12.md`
+
+**Todos:**
+- [ ] Regenerate the table of contents affecting `reports/maintenance-2026-11-12.md`
+
+**Actions:** `build-toc`
+
+**Commands:**
+- `npm run build:toc`
+
+### `reports/maintenance-2026-11-13.md`
+
+**Todos:**
+- [ ] Regenerate the table of contents affecting `reports/maintenance-2026-11-13.md`
+
+**Actions:** `build-toc`
+
+**Commands:**
+- `npm run build:toc`
+
+### `reports/maintenance-2026-11-14.md`
+
+**Todos:**
+- [ ] Regenerate the table of contents affecting `reports/maintenance-2026-11-14.md`
+
+**Actions:** `build-toc`
+
+**Commands:**
+- `npm run build:toc`
+
+### `reports/maintenance-2026-11-15.md`
+
+**Todos:**
+- [ ] Regenerate the table of contents affecting `reports/maintenance-2026-11-15.md`
+
+**Actions:** `build-toc`
+
+**Commands:**
+- `npm run build:toc`
+
+### `reports/maintenance-2026-11-16.md`
+
+**Todos:**
+- [ ] Regenerate the table of contents affecting `reports/maintenance-2026-11-16.md`
+
+**Actions:** `build-toc`
+
+**Commands:**
+- `npm run build:toc`
+
+### `reports/maintenance-2026-11-17.md`
+
+**Todos:**
+- [ ] Regenerate the table of contents affecting `reports/maintenance-2026-11-17.md`
+
+**Actions:** `build-toc`
+
+**Commands:**
+- `npm run build:toc`
+
+### `reports/maintenance-2026-11-18.md`
+
+**Todos:**
+- [ ] Regenerate the table of contents affecting `reports/maintenance-2026-11-18.md`
+
+**Actions:** `build-toc`
+
+**Commands:**
+- `npm run build:toc`
+
+### `reports/maintenance-2026-11-19.md`
+
+**Todos:**
+- [ ] Regenerate the table of contents affecting `reports/maintenance-2026-11-19.md`
+
+**Actions:** `build-toc`
+
+**Commands:**
+- `npm run build:toc`
+
+### `reports/maintenance-2026-11-20.md`
+
+**Todos:**
+- [ ] Regenerate the table of contents affecting `reports/maintenance-2026-11-20.md`
+
+**Actions:** `build-toc`
+
+**Commands:**
+- `npm run build:toc`
+
+### `reports/maintenance-2026-11-21.md`
+
+**Todos:**
+- [ ] Regenerate the table of contents affecting `reports/maintenance-2026-11-21.md`
+
+**Actions:** `build-toc`
+
+**Commands:**
+- `npm run build:toc`
+
+### `reports/maintenance-2026-11-22.md`
+
+**Todos:**
+- [ ] Regenerate the table of contents affecting `reports/maintenance-2026-11-22.md`
+
+**Actions:** `build-toc`
+
+**Commands:**
+- `npm run build:toc`
+
+### `reports/maintenance-2026-11-23.md`
+
+**Todos:**
+- [ ] Regenerate the table of contents affecting `reports/maintenance-2026-11-23.md`
+
+**Actions:** `build-toc`
+
+**Commands:**
+- `npm run build:toc`
+
+### `reports/maintenance-2026-11-24.md`
+
+**Todos:**
+- [ ] Regenerate the table of contents affecting `reports/maintenance-2026-11-24.md`
+
+**Actions:** `build-toc`
+
+**Commands:**
+- `npm run build:toc`
+
+### `reports/maintenance-2026-11-25.md`
+
+**Todos:**
+- [ ] Regenerate the table of contents affecting `reports/maintenance-2026-11-25.md`
+
+**Actions:** `build-toc`
+
+**Commands:**
+- `npm run build:toc`
+
+### `reports/maintenance-2026-11-26.md`
+
+**Todos:**
+- [ ] Regenerate the table of contents affecting `reports/maintenance-2026-11-26.md`
+
+**Actions:** `build-toc`
+
+**Commands:**
+- `npm run build:toc`
+
+### `reports/maintenance-2026-11-27.md`
+
+**Todos:**
+- [ ] Regenerate the table of contents affecting `reports/maintenance-2026-11-27.md`
+
+**Actions:** `build-toc`
+
+**Commands:**
+- `npm run build:toc`
+
+### `reports/maintenance-2026-11-28.md`
+
+**Todos:**
+- [ ] Regenerate the table of contents affecting `reports/maintenance-2026-11-28.md`
+
+**Actions:** `build-toc`
+
+**Commands:**
+- `npm run build:toc`
+
+### `reports/maintenance-2026-11-29.md`
+
+**Todos:**
+- [ ] Regenerate the table of contents affecting `reports/maintenance-2026-11-29.md`
+
+**Actions:** `build-toc`
+
+**Commands:**
+- `npm run build:toc`
+
+### `reports/maintenance-2026-11-30.md`
+
+**Todos:**
+- [ ] Regenerate the table of contents affecting `reports/maintenance-2026-11-30.md`
 
 **Actions:** `build-toc`
 

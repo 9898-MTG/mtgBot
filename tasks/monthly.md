@@ -1,6 +1,6 @@
 # Monthly Tasks
 
-> Generated: 2026-11-01T15:37:25.015Z
+> Generated: 2026-12-02T06:24:01.340Z
 > Files with monthly tasks are listed below with their todos, actions, and commands.
 
 ## Executable commands
@@ -1290,6 +1290,216 @@ _No executable commands for this cadence._
 
 **Actions:** `schema-review`
 
+### `logs/maintenance-2026-11-01.json`
+
+**Todos:**
+- [ ] Review `logs/maintenance-2026-11-01.json` schema and remove stale keys
+
+**Actions:** `schema-review`
+
+### `logs/maintenance-2026-11-02.json`
+
+**Todos:**
+- [ ] Review `logs/maintenance-2026-11-02.json` schema and remove stale keys
+
+**Actions:** `schema-review`
+
+### `logs/maintenance-2026-11-03.json`
+
+**Todos:**
+- [ ] Review `logs/maintenance-2026-11-03.json` schema and remove stale keys
+
+**Actions:** `schema-review`
+
+### `logs/maintenance-2026-11-04.json`
+
+**Todos:**
+- [ ] Review `logs/maintenance-2026-11-04.json` schema and remove stale keys
+
+**Actions:** `schema-review`
+
+### `logs/maintenance-2026-11-05.json`
+
+**Todos:**
+- [ ] Review `logs/maintenance-2026-11-05.json` schema and remove stale keys
+
+**Actions:** `schema-review`
+
+### `logs/maintenance-2026-11-06.json`
+
+**Todos:**
+- [ ] Review `logs/maintenance-2026-11-06.json` schema and remove stale keys
+
+**Actions:** `schema-review`
+
+### `logs/maintenance-2026-11-07.json`
+
+**Todos:**
+- [ ] Review `logs/maintenance-2026-11-07.json` schema and remove stale keys
+
+**Actions:** `schema-review`
+
+### `logs/maintenance-2026-11-08.json`
+
+**Todos:**
+- [ ] Review `logs/maintenance-2026-11-08.json` schema and remove stale keys
+
+**Actions:** `schema-review`
+
+### `logs/maintenance-2026-11-09.json`
+
+**Todos:**
+- [ ] Review `logs/maintenance-2026-11-09.json` schema and remove stale keys
+
+**Actions:** `schema-review`
+
+### `logs/maintenance-2026-11-10.json`
+
+**Todos:**
+- [ ] Review `logs/maintenance-2026-11-10.json` schema and remove stale keys
+
+**Actions:** `schema-review`
+
+### `logs/maintenance-2026-11-11.json`
+
+**Todos:**
+- [ ] Review `logs/maintenance-2026-11-11.json` schema and remove stale keys
+
+**Actions:** `schema-review`
+
+### `logs/maintenance-2026-11-12.json`
+
+**Todos:**
+- [ ] Review `logs/maintenance-2026-11-12.json` schema and remove stale keys
+
+**Actions:** `schema-review`
+
+### `logs/maintenance-2026-11-13.json`
+
+**Todos:**
+- [ ] Review `logs/maintenance-2026-11-13.json` schema and remove stale keys
+
+**Actions:** `schema-review`
+
+### `logs/maintenance-2026-11-14.json`
+
+**Todos:**
+- [ ] Review `logs/maintenance-2026-11-14.json` schema and remove stale keys
+
+**Actions:** `schema-review`
+
+### `logs/maintenance-2026-11-15.json`
+
+**Todos:**
+- [ ] Review `logs/maintenance-2026-11-15.json` schema and remove stale keys
+
+**Actions:** `schema-review`
+
+### `logs/maintenance-2026-11-16.json`
+
+**Todos:**
+- [ ] Review `logs/maintenance-2026-11-16.json` schema and remove stale keys
+
+**Actions:** `schema-review`
+
+### `logs/maintenance-2026-11-17.json`
+
+**Todos:**
+- [ ] Review `logs/maintenance-2026-11-17.json` schema and remove stale keys
+
+**Actions:** `schema-review`
+
+### `logs/maintenance-2026-11-18.json`
+
+**Todos:**
+- [ ] Review `logs/maintenance-2026-11-18.json` schema and remove stale keys
+
+**Actions:** `schema-review`
+
+### `logs/maintenance-2026-11-19.json`
+
+**Todos:**
+- [ ] Review `logs/maintenance-2026-11-19.json` schema and remove stale keys
+
+**Actions:** `schema-review`
+
+### `logs/maintenance-2026-11-20.json`
+
+**Todos:**
+- [ ] Review `logs/maintenance-2026-11-20.json` schema and remove stale keys
+
+**Actions:** `schema-review`
+
+### `logs/maintenance-2026-11-21.json`
+
+**Todos:**
+- [ ] Review `logs/maintenance-2026-11-21.json` schema and remove stale keys
+
+**Actions:** `schema-review`
+
+### `logs/maintenance-2026-11-22.json`
+
+**Todos:**
+- [ ] Review `logs/maintenance-2026-11-22.json` schema and remove stale keys
+
+**Actions:** `schema-review`
+
+### `logs/maintenance-2026-11-23.json`
+
+**Todos:**
+- [ ] Review `logs/maintenance-2026-11-23.json` schema and remove stale keys
+
+**Actions:** `schema-review`
+
+### `logs/maintenance-2026-11-24.json`
+
+**Todos:**
+- [ ] Review `logs/maintenance-2026-11-24.json` schema and remove stale keys
+
+**Actions:** `schema-review`
+
+### `logs/maintenance-2026-11-25.json`
+
+**Todos:**
+- [ ] Review `logs/maintenance-2026-11-25.json` schema and remove stale keys
+
+**Actions:** `schema-review`
+
+### `logs/maintenance-2026-11-26.json`
+
+**Todos:**
+- [ ] Review `logs/maintenance-2026-11-26.json` schema and remove stale keys
+
+**Actions:** `schema-review`
+
+### `logs/maintenance-2026-11-27.json`
+
+**Todos:**
+- [ ] Review `logs/maintenance-2026-11-27.json` schema and remove stale keys
+
+**Actions:** `schema-review`
+
+### `logs/maintenance-2026-11-28.json`
+
+**Todos:**
+- [ ] Review `logs/maintenance-2026-11-28.json` schema and remove stale keys
+
+**Actions:** `schema-review`
+
+### `logs/maintenance-2026-11-29.json`
+
+**Todos:**
+- [ ] Review `logs/maintenance-2026-11-29.json` schema and remove stale keys
+
+**Actions:** `schema-review`
+
+### `logs/maintenance-2026-11-30.json`
+
+**Todos:**
+- [ ] Review `logs/maintenance-2026-11-30.json` schema and remove stale keys
+
+**Actions:** `schema-review`
+
 ### `logs/README.md`
 
 **Todos:**
@@ -2344,6 +2554,216 @@ _No executable commands for this cadence._
 
 **Todos:**
 - [ ] Proofread `reports/maintenance-2026-10-31.md` and refresh outdated sections
+
+**Actions:** `proofread`
+
+### `reports/maintenance-2026-11-01.md`
+
+**Todos:**
+- [ ] Proofread `reports/maintenance-2026-11-01.md` and refresh outdated sections
+
+**Actions:** `proofread`
+
+### `reports/maintenance-2026-11-02.md`
+
+**Todos:**
+- [ ] Proofread `reports/maintenance-2026-11-02.md` and refresh outdated sections
+
+**Actions:** `proofread`
+
+### `reports/maintenance-2026-11-03.md`
+
+**Todos:**
+- [ ] Proofread `reports/maintenance-2026-11-03.md` and refresh outdated sections
+
+**Actions:** `proofread`
+
+### `reports/maintenance-2026-11-04.md`
+
+**Todos:**
+- [ ] Proofread `reports/maintenance-2026-11-04.md` and refresh outdated sections
+
+**Actions:** `proofread`
+
+### `reports/maintenance-2026-11-05.md`
+
+**Todos:**
+- [ ] Proofread `reports/maintenance-2026-11-05.md` and refresh outdated sections
+
+**Actions:** `proofread`
+
+### `reports/maintenance-2026-11-06.md`
+
+**Todos:**
+- [ ] Proofread `reports/maintenance-2026-11-06.md` and refresh outdated sections
+
+**Actions:** `proofread`
+
+### `reports/maintenance-2026-11-07.md`
+
+**Todos:**
+- [ ] Proofread `reports/maintenance-2026-11-07.md` and refresh outdated sections
+
+**Actions:** `proofread`
+
+### `reports/maintenance-2026-11-08.md`
+
+**Todos:**
+- [ ] Proofread `reports/maintenance-2026-11-08.md` and refresh outdated sections
+
+**Actions:** `proofread`
+
+### `reports/maintenance-2026-11-09.md`
+
+**Todos:**
+- [ ] Proofread `reports/maintenance-2026-11-09.md` and refresh outdated sections
+
+**Actions:** `proofread`
+
+### `reports/maintenance-2026-11-10.md`
+
+**Todos:**
+- [ ] Proofread `reports/maintenance-2026-11-10.md` and refresh outdated sections
+
+**Actions:** `proofread`
+
+### `reports/maintenance-2026-11-11.md`
+
+**Todos:**
+- [ ] Proofread `reports/maintenance-2026-11-11.md` and refresh outdated sections
+
+**Actions:** `proofread`
+
+### `reports/maintenance-2026-11-12.md`
+
+**Todos:**
+- [ ] Proofread `reports/maintenance-2026-11-12.md` and refresh outdated sections
+
+**Actions:** `proofread`
+
+### `reports/maintenance-2026-11-13.md`
+
+**Todos:**
+- [ ] Proofread `reports/maintenance-2026-11-13.md` and refresh outdated sections
+
+**Actions:** `proofread`
+
+### `reports/maintenance-2026-11-14.md`
+
+**Todos:**
+- [ ] Proofread `reports/maintenance-2026-11-14.md` and refresh outdated sections
+
+**Actions:** `proofread`
+
+### `reports/maintenance-2026-11-15.md`
+
+**Todos:**
+- [ ] Proofread `reports/maintenance-2026-11-15.md` and refresh outdated sections
+
+**Actions:** `proofread`
+
+### `reports/maintenance-2026-11-16.md`
+
+**Todos:**
+- [ ] Proofread `reports/maintenance-2026-11-16.md` and refresh outdated sections
+
+**Actions:** `proofread`
+
+### `reports/maintenance-2026-11-17.md`
+
+**Todos:**
+- [ ] Proofread `reports/maintenance-2026-11-17.md` and refresh outdated sections
+
+**Actions:** `proofread`
+
+### `reports/maintenance-2026-11-18.md`
+
+**Todos:**
+- [ ] Proofread `reports/maintenance-2026-11-18.md` and refresh outdated sections
+
+**Actions:** `proofread`
+
+### `reports/maintenance-2026-11-19.md`
+
+**Todos:**
+- [ ] Proofread `reports/maintenance-2026-11-19.md` and refresh outdated sections
+
+**Actions:** `proofread`
+
+### `reports/maintenance-2026-11-20.md`
+
+**Todos:**
+- [ ] Proofread `reports/maintenance-2026-11-20.md` and refresh outdated sections
+
+**Actions:** `proofread`
+
+### `reports/maintenance-2026-11-21.md`
+
+**Todos:**
+- [ ] Proofread `reports/maintenance-2026-11-21.md` and refresh outdated sections
+
+**Actions:** `proofread`
+
+### `reports/maintenance-2026-11-22.md`
+
+**Todos:**
+- [ ] Proofread `reports/maintenance-2026-11-22.md` and refresh outdated sections
+
+**Actions:** `proofread`
+
+### `reports/maintenance-2026-11-23.md`
+
+**Todos:**
+- [ ] Proofread `reports/maintenance-2026-11-23.md` and refresh outdated sections
+
+**Actions:** `proofread`
+
+### `reports/maintenance-2026-11-24.md`
+
+**Todos:**
+- [ ] Proofread `reports/maintenance-2026-11-24.md` and refresh outdated sections
+
+**Actions:** `proofread`
+
+### `reports/maintenance-2026-11-25.md`
+
+**Todos:**
+- [ ] Proofread `reports/maintenance-2026-11-25.md` and refresh outdated sections
+
+**Actions:** `proofread`
+
+### `reports/maintenance-2026-11-26.md`
+
+**Todos:**
+- [ ] Proofread `reports/maintenance-2026-11-26.md` and refresh outdated sections
+
+**Actions:** `proofread`
+
+### `reports/maintenance-2026-11-27.md`
+
+**Todos:**
+- [ ] Proofread `reports/maintenance-2026-11-27.md` and refresh outdated sections
+
+**Actions:** `proofread`
+
+### `reports/maintenance-2026-11-28.md`
+
+**Todos:**
+- [ ] Proofread `reports/maintenance-2026-11-28.md` and refresh outdated sections
+
+**Actions:** `proofread`
+
+### `reports/maintenance-2026-11-29.md`
+
+**Todos:**
+- [ ] Proofread `reports/maintenance-2026-11-29.md` and refresh outdated sections
+
+**Actions:** `proofread`
+
+### `reports/maintenance-2026-11-30.md`
+
+**Todos:**
+- [ ] Proofread `reports/maintenance-2026-11-30.md` and refresh outdated sections
 
 **Actions:** `proofread`
 
