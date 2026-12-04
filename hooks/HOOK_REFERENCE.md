@@ -1,7 +1,7 @@
 # Hook Reference
 
 > Auto-generated from `hooks/HookRegistry.js` and `hooks/schemas.js`.
-> Generated: 2026-12-03
+> Generated: 2026-12-04
 
 ---
 
