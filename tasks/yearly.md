@@ -1,6 +1,6 @@
 # Yearly Tasks
 
-> Generated: 2027-01-01T17:00:19.069Z
+> Generated: 2027-01-01T17:08:34.353Z
 > Files with yearly tasks are listed below with their todos, actions, and commands.
 
 ## Executable commands
@@ -1703,6 +1703,13 @@ _No executable commands for this cadence._
 
 **Actions:** `archive`
 
+### `logs/maintenance-2027-01-01.json`
+
+**Todos:**
+- [ ] Archive and version `logs/maintenance-2027-01-01.json` if it holds accumulating data
+
+**Actions:** `archive`
+
 ### `logs/README.md`
 
 **Todos:**
@@ -3170,6 +3177,13 @@ _No executable commands for this cadence._
 
 **Todos:**
 - [ ] Review `reports/maintenance-2026-12-31.md` for accuracy against the current codebase
+
+**Actions:** `annual-doc-review`
+
+### `reports/maintenance-2027-01-01.md`
+
+**Todos:**
+- [ ] Review `reports/maintenance-2027-01-01.md` for accuracy against the current codebase
 
 **Actions:** `annual-doc-review`
 

@@ -1,6 +1,6 @@
 # Daily Tasks
 
-> Generated: 2027-01-01T17:00:19.069Z
+> Generated: 2027-01-01T17:08:34.353Z
 > Files with daily tasks are listed below with their todos, actions, and commands.
 
 ## Executable commands
@@ -2238,6 +2238,16 @@
 **Commands:**
 - `npm run validate:json`
 
+### `logs/maintenance-2027-01-01.json`
+
+**Todos:**
+- [ ] Validate JSON syntax of `logs/maintenance-2027-01-01.json`
+
+**Actions:** `validate-json`
+
+**Commands:**
+- `npm run validate:json`
+
 ### `logs/README.md`
 
 **Todos:**
@@ -3804,6 +3814,13 @@
 
 **Todos:**
 - [ ] Verify links and headings in `reports/maintenance-2026-12-31.md`
+
+**Actions:** `docs-check`
+
+### `reports/maintenance-2027-01-01.md`
+
+**Todos:**
+- [ ] Verify links and headings in `reports/maintenance-2027-01-01.md`
 
 **Actions:** `docs-check`
 

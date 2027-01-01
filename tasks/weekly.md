@@ -1,6 +1,6 @@
 # Weekly Tasks
 
-> Generated: 2027-01-01T17:00:19.069Z
+> Generated: 2027-01-01T17:08:34.353Z
 > Files with weekly tasks are listed below with their todos, actions, and commands.
 
 ## Executable commands
@@ -2431,6 +2431,16 @@
 **Commands:**
 - `npm run format:check`
 
+### `logs/maintenance-2027-01-01.json`
+
+**Todos:**
+- [ ] Check formatting of `logs/maintenance-2027-01-01.json`
+
+**Actions:** `format-check`
+
+**Commands:**
+- `npm run format:check`
+
 ### `logs/README.md`
 
 **Todos:**
@@ -4525,6 +4535,16 @@
 
 **Todos:**
 - [ ] Regenerate the table of contents affecting `reports/maintenance-2026-12-31.md`
+
+**Actions:** `build-toc`
+
+**Commands:**
+- `npm run build:toc`
+
+### `reports/maintenance-2027-01-01.md`
+
+**Todos:**
+- [ ] Regenerate the table of contents affecting `reports/maintenance-2027-01-01.md`
 
 **Actions:** `build-toc`
 

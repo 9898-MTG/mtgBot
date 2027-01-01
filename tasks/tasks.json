@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T17:00:19.069Z",
+  "generatedAt": "2027-01-01T17:08:34.353Z",
   "cadences": [
     "daily",
     "weekly",
@@ -7,11 +7,11 @@
     "yearly"
   ],
   "summary": {
-    "files": 551,
-    "daily": 1323,
-    "weekly": 1698,
-    "monthly": 1102,
-    "yearly": 1102
+    "files": 553,
+    "daily": 1328,
+    "weekly": 1704,
+    "monthly": 1106,
+    "yearly": 1106
   },
   "files": [
     {
@@ -11044,6 +11044,52 @@
       }
     },
     {
+      "file": "logs/maintenance-2027-01-01.json",
+      "category": "json",
+      "cadences": {
+        "daily": {
+          "todos": [
+            "Validate JSON syntax of `logs/maintenance-2027-01-01.json`"
+          ],
+          "actions": [
+            "validate-json"
+          ],
+          "commands": [
+            "npm run validate:json"
+          ]
+        },
+        "weekly": {
+          "todos": [
+            "Check formatting of `logs/maintenance-2027-01-01.json`"
+          ],
+          "actions": [
+            "format-check"
+          ],
+          "commands": [
+            "npm run format:check"
+          ]
+        },
+        "monthly": {
+          "todos": [
+            "Review `logs/maintenance-2027-01-01.json` schema and remove stale keys"
+          ],
+          "actions": [
+            "schema-review"
+          ],
+          "commands": []
+        },
+        "yearly": {
+          "todos": [
+            "Archive and version `logs/maintenance-2027-01-01.json` if it holds accumulating data"
+          ],
+          "actions": [
+            "archive"
+          ],
+          "commands": []
+        }
+      }
+    },
+    {
       "file": "logs/README.md",
       "category": "markdown",
       "cadences": {
@@ -20341,6 +20387,50 @@
         "yearly": {
           "todos": [
             "Review `reports/maintenance-2026-12-31.md` for accuracy against the current codebase"
+          ],
+          "actions": [
+            "annual-doc-review"
+          ],
+          "commands": []
+        }
+      }
+    },
+    {
+      "file": "reports/maintenance-2027-01-01.md",
+      "category": "markdown",
+      "cadences": {
+        "daily": {
+          "todos": [
+            "Verify links and headings in `reports/maintenance-2027-01-01.md`"
+          ],
+          "actions": [
+            "docs-check"
+          ],
+          "commands": []
+        },
+        "weekly": {
+          "todos": [
+            "Regenerate the table of contents affecting `reports/maintenance-2027-01-01.md`"
+          ],
+          "actions": [
+            "build-toc"
+          ],
+          "commands": [
+            "npm run build:toc"
+          ]
+        },
+        "monthly": {
+          "todos": [
+            "Proofread `reports/maintenance-2027-01-01.md` and refresh outdated sections"
+          ],
+          "actions": [
+            "proofread"
+          ],
+          "commands": []
+        },
+        "yearly": {
+          "todos": [
+            "Review `reports/maintenance-2027-01-01.md` for accuracy against the current codebase"
           ],
           "actions": [
             "annual-doc-review"

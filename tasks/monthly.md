@@ -1,6 +1,6 @@
 # Monthly Tasks
 
-> Generated: 2027-01-01T17:00:19.069Z
+> Generated: 2027-01-01T17:08:34.353Z
 > Files with monthly tasks are listed below with their todos, actions, and commands.
 
 ## Executable commands
@@ -1703,6 +1703,13 @@ _No executable commands for this cadence._
 
 **Actions:** `schema-review`
 
+### `logs/maintenance-2027-01-01.json`
+
+**Todos:**
+- [ ] Review `logs/maintenance-2027-01-01.json` schema and remove stale keys
+
+**Actions:** `schema-review`
+
 ### `logs/README.md`
 
 **Todos:**
@@ -3170,6 +3177,13 @@ _No executable commands for this cadence._
 
 **Todos:**
 - [ ] Proofread `reports/maintenance-2026-12-31.md` and refresh outdated sections
+
+**Actions:** `proofread`
+
+### `reports/maintenance-2027-01-01.md`
+
+**Todos:**
+- [ ] Proofread `reports/maintenance-2027-01-01.md` and refresh outdated sections
 
 **Actions:** `proofread`
 
