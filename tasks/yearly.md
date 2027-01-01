@@ -1,6 +1,6 @@
 # Yearly Tasks
 
-> Generated: 2026-12-02T06:24:01.340Z
+> Generated: 2027-01-01T17:00:19.069Z
 > Files with yearly tasks are listed below with their todos, actions, and commands.
 
 ## Executable commands
@@ -1500,6 +1500,209 @@ _No executable commands for this cadence._
 
 **Actions:** `archive`
 
+### `logs/maintenance-2026-12-02.json`
+
+**Todos:**
+- [ ] Archive and version `logs/maintenance-2026-12-02.json` if it holds accumulating data
+
+**Actions:** `archive`
+
+### `logs/maintenance-2026-12-03.json`
+
+**Todos:**
+- [ ] Archive and version `logs/maintenance-2026-12-03.json` if it holds accumulating data
+
+**Actions:** `archive`
+
+### `logs/maintenance-2026-12-04.json`
+
+**Todos:**
+- [ ] Archive and version `logs/maintenance-2026-12-04.json` if it holds accumulating data
+
+**Actions:** `archive`
+
+### `logs/maintenance-2026-12-05.json`
+
+**Todos:**
+- [ ] Archive and version `logs/maintenance-2026-12-05.json` if it holds accumulating data
+
+**Actions:** `archive`
+
+### `logs/maintenance-2026-12-06.json`
+
+**Todos:**
+- [ ] Archive and version `logs/maintenance-2026-12-06.json` if it holds accumulating data
+
+**Actions:** `archive`
+
+### `logs/maintenance-2026-12-07.json`
+
+**Todos:**
+- [ ] Archive and version `logs/maintenance-2026-12-07.json` if it holds accumulating data
+
+**Actions:** `archive`
+
+### `logs/maintenance-2026-12-08.json`
+
+**Todos:**
+- [ ] Archive and version `logs/maintenance-2026-12-08.json` if it holds accumulating data
+
+**Actions:** `archive`
+
+### `logs/maintenance-2026-12-09.json`
+
+**Todos:**
+- [ ] Archive and version `logs/maintenance-2026-12-09.json` if it holds accumulating data
+
+**Actions:** `archive`
+
+### `logs/maintenance-2026-12-11.json`
+
+**Todos:**
+- [ ] Archive and version `logs/maintenance-2026-12-11.json` if it holds accumulating data
+
+**Actions:** `archive`
+
+### `logs/maintenance-2026-12-12.json`
+
+**Todos:**
+- [ ] Archive and version `logs/maintenance-2026-12-12.json` if it holds accumulating data
+
+**Actions:** `archive`
+
+### `logs/maintenance-2026-12-13.json`
+
+**Todos:**
+- [ ] Archive and version `logs/maintenance-2026-12-13.json` if it holds accumulating data
+
+**Actions:** `archive`
+
+### `logs/maintenance-2026-12-14.json`
+
+**Todos:**
+- [ ] Archive and version `logs/maintenance-2026-12-14.json` if it holds accumulating data
+
+**Actions:** `archive`
+
+### `logs/maintenance-2026-12-15.json`
+
+**Todos:**
+- [ ] Archive and version `logs/maintenance-2026-12-15.json` if it holds accumulating data
+
+**Actions:** `archive`
+
+### `logs/maintenance-2026-12-16.json`
+
+**Todos:**
+- [ ] Archive and version `logs/maintenance-2026-12-16.json` if it holds accumulating data
+
+**Actions:** `archive`
+
+### `logs/maintenance-2026-12-17.json`
+
+**Todos:**
+- [ ] Archive and version `logs/maintenance-2026-12-17.json` if it holds accumulating data
+
+**Actions:** `archive`
+
+### `logs/maintenance-2026-12-18.json`
+
+**Todos:**
+- [ ] Archive and version `logs/maintenance-2026-12-18.json` if it holds accumulating data
+
+**Actions:** `archive`
+
+### `logs/maintenance-2026-12-19.json`
+
+**Todos:**
+- [ ] Archive and version `logs/maintenance-2026-12-19.json` if it holds accumulating data
+
+**Actions:** `archive`
+
+### `logs/maintenance-2026-12-20.json`
+
+**Todos:**
+- [ ] Archive and version `logs/maintenance-2026-12-20.json` if it holds accumulating data
+
+**Actions:** `archive`
+
+### `logs/maintenance-2026-12-21.json`
+
+**Todos:**
+- [ ] Archive and version `logs/maintenance-2026-12-21.json` if it holds accumulating data
+
+**Actions:** `archive`
+
+### `logs/maintenance-2026-12-22.json`
+
+**Todos:**
+- [ ] Archive and version `logs/maintenance-2026-12-22.json` if it holds accumulating data
+
+**Actions:** `archive`
+
+### `logs/maintenance-2026-12-23.json`
+
+**Todos:**
+- [ ] Archive and version `logs/maintenance-2026-12-23.json` if it holds accumulating data
+
+**Actions:** `archive`
+
+### `logs/maintenance-2026-12-24.json`
+
+**Todos:**
+- [ ] Archive and version `logs/maintenance-2026-12-24.json` if it holds accumulating data
+
+**Actions:** `archive`
+
+### `logs/maintenance-2026-12-25.json`
+
+**Todos:**
+- [ ] Archive and version `logs/maintenance-2026-12-25.json` if it holds accumulating data
+
+**Actions:** `archive`
+
+### `logs/maintenance-2026-12-26.json`
+
+**Todos:**
+- [ ] Archive and version `logs/maintenance-2026-12-26.json` if it holds accumulating data
+
+**Actions:** `archive`
+
+### `logs/maintenance-2026-12-27.json`
+
+**Todos:**
+- [ ] Archive and version `logs/maintenance-2026-12-27.json` if it holds accumulating data
+
+**Actions:** `archive`
+
+### `logs/maintenance-2026-12-28.json`
+
+**Todos:**
+- [ ] Archive and version `logs/maintenance-2026-12-28.json` if it holds accumulating data
+
+**Actions:** `archive`
+
+### `logs/maintenance-2026-12-29.json`
+
+**Todos:**
+- [ ] Archive and version `logs/maintenance-2026-12-29.json` if it holds accumulating data
+
+**Actions:** `archive`
+
+### `logs/maintenance-2026-12-30.json`
+
+**Todos:**
+- [ ] Archive and version `logs/maintenance-2026-12-30.json` if it holds accumulating data
+
+**Actions:** `archive`
+
+### `logs/maintenance-2026-12-31.json`
+
+**Todos:**
+- [ ] Archive and version `logs/maintenance-2026-12-31.json` if it holds accumulating data
+
+**Actions:** `archive`
+
 ### `logs/README.md`
 
 **Todos:**
@@ -2764,6 +2967,209 @@ _No executable commands for this cadence._
 
 **Todos:**
 - [ ] Review `reports/maintenance-2026-11-30.md` for accuracy against the current codebase
+
+**Actions:** `annual-doc-review`
+
+### `reports/maintenance-2026-12-02.md`
+
+**Todos:**
+- [ ] Review `reports/maintenance-2026-12-02.md` for accuracy against the current codebase
+
+**Actions:** `annual-doc-review`
+
+### `reports/maintenance-2026-12-03.md`
+
+**Todos:**
+- [ ] Review `reports/maintenance-2026-12-03.md` for accuracy against the current codebase
+
+**Actions:** `annual-doc-review`
+
+### `reports/maintenance-2026-12-04.md`
+
+**Todos:**
+- [ ] Review `reports/maintenance-2026-12-04.md` for accuracy against the current codebase
+
+**Actions:** `annual-doc-review`
+
+### `reports/maintenance-2026-12-05.md`
+
+**Todos:**
+- [ ] Review `reports/maintenance-2026-12-05.md` for accuracy against the current codebase
+
+**Actions:** `annual-doc-review`
+
+### `reports/maintenance-2026-12-06.md`
+
+**Todos:**
+- [ ] Review `reports/maintenance-2026-12-06.md` for accuracy against the current codebase
+
+**Actions:** `annual-doc-review`
+
+### `reports/maintenance-2026-12-07.md`
+
+**Todos:**
+- [ ] Review `reports/maintenance-2026-12-07.md` for accuracy against the current codebase
+
+**Actions:** `annual-doc-review`
+
+### `reports/maintenance-2026-12-08.md`
+
+**Todos:**
+- [ ] Review `reports/maintenance-2026-12-08.md` for accuracy against the current codebase
+
+**Actions:** `annual-doc-review`
+
+### `reports/maintenance-2026-12-09.md`
+
+**Todos:**
+- [ ] Review `reports/maintenance-2026-12-09.md` for accuracy against the current codebase
+
+**Actions:** `annual-doc-review`
+
+### `reports/maintenance-2026-12-11.md`
+
+**Todos:**
+- [ ] Review `reports/maintenance-2026-12-11.md` for accuracy against the current codebase
+
+**Actions:** `annual-doc-review`
+
+### `reports/maintenance-2026-12-12.md`
+
+**Todos:**
+- [ ] Review `reports/maintenance-2026-12-12.md` for accuracy against the current codebase
+
+**Actions:** `annual-doc-review`
+
+### `reports/maintenance-2026-12-13.md`
+
+**Todos:**
+- [ ] Review `reports/maintenance-2026-12-13.md` for accuracy against the current codebase
+
+**Actions:** `annual-doc-review`
+
+### `reports/maintenance-2026-12-14.md`
+
+**Todos:**
+- [ ] Review `reports/maintenance-2026-12-14.md` for accuracy against the current codebase
+
+**Actions:** `annual-doc-review`
+
+### `reports/maintenance-2026-12-15.md`
+
+**Todos:**
+- [ ] Review `reports/maintenance-2026-12-15.md` for accuracy against the current codebase
+
+**Actions:** `annual-doc-review`
+
+### `reports/maintenance-2026-12-16.md`
+
+**Todos:**
+- [ ] Review `reports/maintenance-2026-12-16.md` for accuracy against the current codebase
+
+**Actions:** `annual-doc-review`
+
+### `reports/maintenance-2026-12-17.md`
+
+**Todos:**
+- [ ] Review `reports/maintenance-2026-12-17.md` for accuracy against the current codebase
+
+**Actions:** `annual-doc-review`
+
+### `reports/maintenance-2026-12-18.md`
+
+**Todos:**
+- [ ] Review `reports/maintenance-2026-12-18.md` for accuracy against the current codebase
+
+**Actions:** `annual-doc-review`
+
+### `reports/maintenance-2026-12-19.md`
+
+**Todos:**
+- [ ] Review `reports/maintenance-2026-12-19.md` for accuracy against the current codebase
+
+**Actions:** `annual-doc-review`
+
+### `reports/maintenance-2026-12-20.md`
+
+**Todos:**
+- [ ] Review `reports/maintenance-2026-12-20.md` for accuracy against the current codebase
+
+**Actions:** `annual-doc-review`
+
+### `reports/maintenance-2026-12-21.md`
+
+**Todos:**
+- [ ] Review `reports/maintenance-2026-12-21.md` for accuracy against the current codebase
+
+**Actions:** `annual-doc-review`
+
+### `reports/maintenance-2026-12-22.md`
+
+**Todos:**
+- [ ] Review `reports/maintenance-2026-12-22.md` for accuracy against the current codebase
+
+**Actions:** `annual-doc-review`
+
+### `reports/maintenance-2026-12-23.md`
+
+**Todos:**
+- [ ] Review `reports/maintenance-2026-12-23.md` for accuracy against the current codebase
+
+**Actions:** `annual-doc-review`
+
+### `reports/maintenance-2026-12-24.md`
+
+**Todos:**
+- [ ] Review `reports/maintenance-2026-12-24.md` for accuracy against the current codebase
+
+**Actions:** `annual-doc-review`
+
+### `reports/maintenance-2026-12-25.md`
+
+**Todos:**
+- [ ] Review `reports/maintenance-2026-12-25.md` for accuracy against the current codebase
+
+**Actions:** `annual-doc-review`
+
+### `reports/maintenance-2026-12-26.md`
+
+**Todos:**
+- [ ] Review `reports/maintenance-2026-12-26.md` for accuracy against the current codebase
+
+**Actions:** `annual-doc-review`
+
+### `reports/maintenance-2026-12-27.md`
+
+**Todos:**
+- [ ] Review `reports/maintenance-2026-12-27.md` for accuracy against the current codebase
+
+**Actions:** `annual-doc-review`
+
+### `reports/maintenance-2026-12-28.md`
+
+**Todos:**
+- [ ] Review `reports/maintenance-2026-12-28.md` for accuracy against the current codebase
+
+**Actions:** `annual-doc-review`
+
+### `reports/maintenance-2026-12-29.md`
+
+**Todos:**
+- [ ] Review `reports/maintenance-2026-12-29.md` for accuracy against the current codebase
+
+**Actions:** `annual-doc-review`
+
+### `reports/maintenance-2026-12-30.md`
+
+**Todos:**
+- [ ] Review `reports/maintenance-2026-12-30.md` for accuracy against the current codebase
+
+**Actions:** `annual-doc-review`
+
+### `reports/maintenance-2026-12-31.md`
+
+**Todos:**
+- [ ] Review `reports/maintenance-2026-12-31.md` for accuracy against the current codebase
 
 **Actions:** `annual-doc-review`
 

@@ -1,6 +1,6 @@
 # Daily Tasks
 
-> Generated: 2026-12-02T06:24:01.340Z
+> Generated: 2027-01-01T17:00:19.069Z
 > Files with daily tasks are listed below with their todos, actions, and commands.
 
 ## Executable commands
@@ -1948,6 +1948,296 @@
 **Commands:**
 - `npm run validate:json`
 
+### `logs/maintenance-2026-12-02.json`
+
+**Todos:**
+- [ ] Validate JSON syntax of `logs/maintenance-2026-12-02.json`
+
+**Actions:** `validate-json`
+
+**Commands:**
+- `npm run validate:json`
+
+### `logs/maintenance-2026-12-03.json`
+
+**Todos:**
+- [ ] Validate JSON syntax of `logs/maintenance-2026-12-03.json`
+
+**Actions:** `validate-json`
+
+**Commands:**
+- `npm run validate:json`
+
+### `logs/maintenance-2026-12-04.json`
+
+**Todos:**
+- [ ] Validate JSON syntax of `logs/maintenance-2026-12-04.json`
+
+**Actions:** `validate-json`
+
+**Commands:**
+- `npm run validate:json`
+
+### `logs/maintenance-2026-12-05.json`
+
+**Todos:**
+- [ ] Validate JSON syntax of `logs/maintenance-2026-12-05.json`
+
+**Actions:** `validate-json`
+
+**Commands:**
+- `npm run validate:json`
+
+### `logs/maintenance-2026-12-06.json`
+
+**Todos:**
+- [ ] Validate JSON syntax of `logs/maintenance-2026-12-06.json`
+
+**Actions:** `validate-json`
+
+**Commands:**
+- `npm run validate:json`
+
+### `logs/maintenance-2026-12-07.json`
+
+**Todos:**
+- [ ] Validate JSON syntax of `logs/maintenance-2026-12-07.json`
+
+**Actions:** `validate-json`
+
+**Commands:**
+- `npm run validate:json`
+
+### `logs/maintenance-2026-12-08.json`
+
+**Todos:**
+- [ ] Validate JSON syntax of `logs/maintenance-2026-12-08.json`
+
+**Actions:** `validate-json`
+
+**Commands:**
+- `npm run validate:json`
+
+### `logs/maintenance-2026-12-09.json`
+
+**Todos:**
+- [ ] Validate JSON syntax of `logs/maintenance-2026-12-09.json`
+
+**Actions:** `validate-json`
+
+**Commands:**
+- `npm run validate:json`
+
+### `logs/maintenance-2026-12-11.json`
+
+**Todos:**
+- [ ] Validate JSON syntax of `logs/maintenance-2026-12-11.json`
+
+**Actions:** `validate-json`
+
+**Commands:**
+- `npm run validate:json`
+
+### `logs/maintenance-2026-12-12.json`
+
+**Todos:**
+- [ ] Validate JSON syntax of `logs/maintenance-2026-12-12.json`
+
+**Actions:** `validate-json`
+
+**Commands:**
+- `npm run validate:json`
+
+### `logs/maintenance-2026-12-13.json`
+
+**Todos:**
+- [ ] Validate JSON syntax of `logs/maintenance-2026-12-13.json`
+
+**Actions:** `validate-json`
+
+**Commands:**
+- `npm run validate:json`
+
+### `logs/maintenance-2026-12-14.json`
+
+**Todos:**
+- [ ] Validate JSON syntax of `logs/maintenance-2026-12-14.json`
+
+**Actions:** `validate-json`
+
+**Commands:**
+- `npm run validate:json`
+
+### `logs/maintenance-2026-12-15.json`
+
+**Todos:**
+- [ ] Validate JSON syntax of `logs/maintenance-2026-12-15.json`
+
+**Actions:** `validate-json`
+
+**Commands:**
+- `npm run validate:json`
+
+### `logs/maintenance-2026-12-16.json`
+
+**Todos:**
+- [ ] Validate JSON syntax of `logs/maintenance-2026-12-16.json`
+
+**Actions:** `validate-json`
+
+**Commands:**
+- `npm run validate:json`
+
+### `logs/maintenance-2026-12-17.json`
+
+**Todos:**
+- [ ] Validate JSON syntax of `logs/maintenance-2026-12-17.json`
+
+**Actions:** `validate-json`
+
+**Commands:**
+- `npm run validate:json`
+
+### `logs/maintenance-2026-12-18.json`
+
+**Todos:**
+- [ ] Validate JSON syntax of `logs/maintenance-2026-12-18.json`
+
+**Actions:** `validate-json`
+
+**Commands:**
+- `npm run validate:json`
+
+### `logs/maintenance-2026-12-19.json`
+
+**Todos:**
+- [ ] Validate JSON syntax of `logs/maintenance-2026-12-19.json`
+
+**Actions:** `validate-json`
+
+**Commands:**
+- `npm run validate:json`
+
+### `logs/maintenance-2026-12-20.json`
+
+**Todos:**
+- [ ] Validate JSON syntax of `logs/maintenance-2026-12-20.json`
+
+**Actions:** `validate-json`
+
+**Commands:**
+- `npm run validate:json`
+
+### `logs/maintenance-2026-12-21.json`
+
+**Todos:**
+- [ ] Validate JSON syntax of `logs/maintenance-2026-12-21.json`
+
+**Actions:** `validate-json`
+
+**Commands:**
+- `npm run validate:json`
+
+### `logs/maintenance-2026-12-22.json`
+
+**Todos:**
+- [ ] Validate JSON syntax of `logs/maintenance-2026-12-22.json`
+
+**Actions:** `validate-json`
+
+**Commands:**
+- `npm run validate:json`
+
+### `logs/maintenance-2026-12-23.json`
+
+**Todos:**
+- [ ] Validate JSON syntax of `logs/maintenance-2026-12-23.json`
+
+**Actions:** `validate-json`
+
+**Commands:**
+- `npm run validate:json`
+
+### `logs/maintenance-2026-12-24.json`
+
+**Todos:**
+- [ ] Validate JSON syntax of `logs/maintenance-2026-12-24.json`
+
+**Actions:** `validate-json`
+
+**Commands:**
+- `npm run validate:json`
+
+### `logs/maintenance-2026-12-25.json`
+
+**Todos:**
+- [ ] Validate JSON syntax of `logs/maintenance-2026-12-25.json`
+
+**Actions:** `validate-json`
+
+**Commands:**
+- `npm run validate:json`
+
+### `logs/maintenance-2026-12-26.json`
+
+**Todos:**
+- [ ] Validate JSON syntax of `logs/maintenance-2026-12-26.json`
+
+**Actions:** `validate-json`
+
+**Commands:**
+- `npm run validate:json`
+
+### `logs/maintenance-2026-12-27.json`
+
+**Todos:**
+- [ ] Validate JSON syntax of `logs/maintenance-2026-12-27.json`
+
+**Actions:** `validate-json`
+
+**Commands:**
+- `npm run validate:json`
+
+### `logs/maintenance-2026-12-28.json`
+
+**Todos:**
+- [ ] Validate JSON syntax of `logs/maintenance-2026-12-28.json`
+
+**Actions:** `validate-json`
+
+**Commands:**
+- `npm run validate:json`
+
+### `logs/maintenance-2026-12-29.json`
+
+**Todos:**
+- [ ] Validate JSON syntax of `logs/maintenance-2026-12-29.json`
+
+**Actions:** `validate-json`
+
+**Commands:**
+- `npm run validate:json`
+
+### `logs/maintenance-2026-12-30.json`
+
+**Todos:**
+- [ ] Validate JSON syntax of `logs/maintenance-2026-12-30.json`
+
+**Actions:** `validate-json`
+
+**Commands:**
+- `npm run validate:json`
+
+### `logs/maintenance-2026-12-31.json`
+
+**Todos:**
+- [ ] Validate JSON syntax of `logs/maintenance-2026-12-31.json`
+
+**Actions:** `validate-json`
+
+**Commands:**
+- `npm run validate:json`
+
 ### `logs/README.md`
 
 **Todos:**
@@ -3311,6 +3601,209 @@
 
 **Todos:**
 - [ ] Verify links and headings in `reports/maintenance-2026-11-30.md`
+
+**Actions:** `docs-check`
+
+### `reports/maintenance-2026-12-02.md`
+
+**Todos:**
+- [ ] Verify links and headings in `reports/maintenance-2026-12-02.md`
+
+**Actions:** `docs-check`
+
+### `reports/maintenance-2026-12-03.md`
+
+**Todos:**
+- [ ] Verify links and headings in `reports/maintenance-2026-12-03.md`
+
+**Actions:** `docs-check`
+
+### `reports/maintenance-2026-12-04.md`
+
+**Todos:**
+- [ ] Verify links and headings in `reports/maintenance-2026-12-04.md`
+
+**Actions:** `docs-check`
+
+### `reports/maintenance-2026-12-05.md`
+
+**Todos:**
+- [ ] Verify links and headings in `reports/maintenance-2026-12-05.md`
+
+**Actions:** `docs-check`
+
+### `reports/maintenance-2026-12-06.md`
+
+**Todos:**
+- [ ] Verify links and headings in `reports/maintenance-2026-12-06.md`
+
+**Actions:** `docs-check`
+
+### `reports/maintenance-2026-12-07.md`
+
+**Todos:**
+- [ ] Verify links and headings in `reports/maintenance-2026-12-07.md`
+
+**Actions:** `docs-check`
+
+### `reports/maintenance-2026-12-08.md`
+
+**Todos:**
+- [ ] Verify links and headings in `reports/maintenance-2026-12-08.md`
+
+**Actions:** `docs-check`
+
+### `reports/maintenance-2026-12-09.md`
+
+**Todos:**
+- [ ] Verify links and headings in `reports/maintenance-2026-12-09.md`
+
+**Actions:** `docs-check`
+
+### `reports/maintenance-2026-12-11.md`
+
+**Todos:**
+- [ ] Verify links and headings in `reports/maintenance-2026-12-11.md`
+
+**Actions:** `docs-check`
+
+### `reports/maintenance-2026-12-12.md`
+
+**Todos:**
+- [ ] Verify links and headings in `reports/maintenance-2026-12-12.md`
+
+**Actions:** `docs-check`
+
+### `reports/maintenance-2026-12-13.md`
+
+**Todos:**
+- [ ] Verify links and headings in `reports/maintenance-2026-12-13.md`
+
+**Actions:** `docs-check`
+
+### `reports/maintenance-2026-12-14.md`
+
+**Todos:**
+- [ ] Verify links and headings in `reports/maintenance-2026-12-14.md`
+
+**Actions:** `docs-check`
+
+### `reports/maintenance-2026-12-15.md`
+
+**Todos:**
+- [ ] Verify links and headings in `reports/maintenance-2026-12-15.md`
+
+**Actions:** `docs-check`
+
+### `reports/maintenance-2026-12-16.md`
+
+**Todos:**
+- [ ] Verify links and headings in `reports/maintenance-2026-12-16.md`
+
+**Actions:** `docs-check`
+
+### `reports/maintenance-2026-12-17.md`
+
+**Todos:**
+- [ ] Verify links and headings in `reports/maintenance-2026-12-17.md`
+
+**Actions:** `docs-check`
+
+### `reports/maintenance-2026-12-18.md`
+
+**Todos:**
+- [ ] Verify links and headings in `reports/maintenance-2026-12-18.md`
+
+**Actions:** `docs-check`
+
+### `reports/maintenance-2026-12-19.md`
+
+**Todos:**
+- [ ] Verify links and headings in `reports/maintenance-2026-12-19.md`
+
+**Actions:** `docs-check`
+
+### `reports/maintenance-2026-12-20.md`
+
+**Todos:**
+- [ ] Verify links and headings in `reports/maintenance-2026-12-20.md`
+
+**Actions:** `docs-check`
+
+### `reports/maintenance-2026-12-21.md`
+
+**Todos:**
+- [ ] Verify links and headings in `reports/maintenance-2026-12-21.md`
+
+**Actions:** `docs-check`
+
+### `reports/maintenance-2026-12-22.md`
+
+**Todos:**
+- [ ] Verify links and headings in `reports/maintenance-2026-12-22.md`
+
+**Actions:** `docs-check`
+
+### `reports/maintenance-2026-12-23.md`
+
+**Todos:**
+- [ ] Verify links and headings in `reports/maintenance-2026-12-23.md`
+
+**Actions:** `docs-check`
+
+### `reports/maintenance-2026-12-24.md`
+
+**Todos:**
+- [ ] Verify links and headings in `reports/maintenance-2026-12-24.md`
+
+**Actions:** `docs-check`
+
+### `reports/maintenance-2026-12-25.md`
+
+**Todos:**
+- [ ] Verify links and headings in `reports/maintenance-2026-12-25.md`
+
+**Actions:** `docs-check`
+
+### `reports/maintenance-2026-12-26.md`
+
+**Todos:**
+- [ ] Verify links and headings in `reports/maintenance-2026-12-26.md`
+
+**Actions:** `docs-check`
+
+### `reports/maintenance-2026-12-27.md`
+
+**Todos:**
+- [ ] Verify links and headings in `reports/maintenance-2026-12-27.md`
+
+**Actions:** `docs-check`
+
+### `reports/maintenance-2026-12-28.md`
+
+**Todos:**
+- [ ] Verify links and headings in `reports/maintenance-2026-12-28.md`
+
+**Actions:** `docs-check`
+
+### `reports/maintenance-2026-12-29.md`
+
+**Todos:**
+- [ ] Verify links and headings in `reports/maintenance-2026-12-29.md`
+
+**Actions:** `docs-check`
+
+### `reports/maintenance-2026-12-30.md`
+
+**Todos:**
+- [ ] Verify links and headings in `reports/maintenance-2026-12-30.md`
+
+**Actions:** `docs-check`
+
+### `reports/maintenance-2026-12-31.md`
+
+**Todos:**
+- [ ] Verify links and headings in `reports/maintenance-2026-12-31.md`
 
 **Actions:** `docs-check`
 
