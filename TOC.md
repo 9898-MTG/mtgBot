@@ -259,6 +259,7 @@
         - [maintenance-2026-12-30.json](logs/maintenance-2026-12-30.json)
         - [maintenance-2026-12-31.json](logs/maintenance-2026-12-31.json)
         - [maintenance-2027-01-01.json](logs/maintenance-2027-01-01.json)
+        - [maintenance-2027-01-02.json](logs/maintenance-2027-01-02.json)
     - **lua/**
         - [README.md](lua/README.md)
         - [index.html](lua/index.html)
@@ -501,6 +502,7 @@
         - [maintenance-2026-12-30.md](reports/maintenance-2026-12-30.md)
         - [maintenance-2026-12-31.md](reports/maintenance-2026-12-31.md)
         - [maintenance-2027-01-01.md](reports/maintenance-2027-01-01.md)
+        - [maintenance-2027-01-02.md](reports/maintenance-2027-01-02.md)
     - **repositories/**
         - [README.md](repositories/README.md)
         - [index.html](repositories/index.html)
